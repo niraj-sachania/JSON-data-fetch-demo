@@ -1,0 +1,46 @@
+{
+  "easy": [
+    {
+      "text": "What does Ambitious mean",
+      "options": [
+        "To be very old",
+        "Having a strong desire to achieve success",
+        "To leave quickly",
+        "Hopeful and confident about the future"
+      ],
+      "answer": 1
+    },
+    {
+      "text": "What does Benevolent mean",
+      "options": [
+        "Kind and generous",
+        "Very cheerful",
+        "Expressed clearly, easy to understand",
+        "Strong and healthy"
+      ],
+      "answer": 0
+    }
+  ],
+  "medium": [
+    {
+      "text": "What does Candid mean",
+      "options": [
+        "Honest and open",
+        "Hopeful",
+        "Cheerful and friendly",
+        "Old-fashioned"
+      ],
+      "answer": 0
+    },
+    {
+      "text": "What does Diligent mean",
+      "options": [
+        "New or unusual",
+        "Very small",
+        "Showing careful and persistent effort",
+        "Eager or enthusiastic"
+      ],
+      "answer": 2
+    }
+  ]
+}
